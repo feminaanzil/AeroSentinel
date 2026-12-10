@@ -1,0 +1,21 @@
+# AeroSentinel - Python dependencies (tested on Google Colab, Python 3.12+)
+numpy
+pandas
+scipy
+scikit-learn>=1.4
+pyod>=2.0
+torch
+lightgbm
+xgboost
+statsmodels
+shap
+matplotlib
+joblib
+pyarrow
+xarray
+netCDF4
+h5netcdf
+cdsapi
+boto3
+requests
+gradio
